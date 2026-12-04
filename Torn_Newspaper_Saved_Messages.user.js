@@ -4,10 +4,10 @@
 // @version      1.0.0
 // @description  Save and restore a reusable message on Torn City's Newspaper Classified Ads page.
 // @author       peeta22 [2268033]
-// @match        https://www.torn.com/newspaper_class.php*
-// @downloadURL  https://raw.githubusercontent.com/peetam22/Torn-Newspaper-Save-Classified-Ad/main/Torn_Newspaper_Saved_Messages.user.js
-// @updateURL    https://raw.githubusercontent.com/peetam22/Torn-Newspaper-Save-Classified-Ad/main/Torn_Newspaper_Saved_Messages.user.js
+// @license      MIT
+// @homepageURL  https://github.com/peetam22/Torn-Newspaper-Save-Classified-Ad
 // @supportURL   https://github.com/peetam22/Torn-Newspaper-Save-Classified-Ad/issues
+// @match        https://www.torn.com/newspaper_class.php*
 // @grant        none
 // @run-at       document-idle
 // ==/UserScript==

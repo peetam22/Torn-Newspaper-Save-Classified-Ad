@@ -1,4 +1,4 @@
-# Torn Newspaper - Saved Classified Messages
+# Torn Newspaper - Save Classified Ad
 
 A Tampermonkey userscript that adds **Copy Message** and **Paste Message** buttons to Torn City's Newspaper Classified Ads page.
 

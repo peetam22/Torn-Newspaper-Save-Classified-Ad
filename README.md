@@ -13,7 +13,7 @@ A Tampermonkey userscript that adds **Copy Message** and **Paste Message** butto
 ## Installation
 
 1. Install [Tampermonkey](https://www.tampermonkey.net/) in your browser.
-2. Install the script from [Greasy Fork](https://greasyfork.org/) once it is published, or open `Torn_Newspaper_Saved_Messages.user.js` in this repository and use the Raw view.
+2. Install the script from [Greasy Fork](https://greasyfork.org/) or open `Torn_Newspaper_Saved_Messages.user.js` in this repository and use the Raw view.
 3. Approve the installation in Tampermonkey.
 4. Visit [Torn City's Newspaper Classified Ads](https://www.torn.com/newspaper_class.php#/p=main).
 

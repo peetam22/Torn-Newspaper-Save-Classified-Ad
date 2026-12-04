@@ -2,6 +2,26 @@
 
 A Tampermonkey userscript that adds **Copy Message** and **Paste Message** buttons to Torn City's Newspaper Classified Ads page.
 
+## Preview
+
+### Classified ad editor
+
+The Copy Message and Paste Message buttons appear alongside Torn City's existing Submit and Cancel controls.
+
+![Classified ad editor showing Copy Message and Paste Message buttons](images/classified-ad-buttons.webp)
+
+### Message saved
+
+After clicking **Copy Message**, the script confirms that the message has been saved.
+
+![Message saved confirmation](images/message-saved.webp)
+
+### Message pasted
+
+After clicking **Paste Message**, the script confirms that the saved message has been restored to the text box.
+
+![Message pasted confirmation](images/message-pasted.webp)
+
 ## Features
 
 - **Copy Message** saves the current classified-ad text in your browser's local storage.

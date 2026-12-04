@@ -1,5 +1,5 @@
 // ==UserScript==
-// @name         Torn Newspaper - Saved Classified Messages
+// @name         Torn Newspaper - Save Classified Ad
 // @namespace    peeta22.torn
 // @version      1.0.0
 // @description  Save and restore a reusable message on Torn City's Newspaper Classified Ads page.
